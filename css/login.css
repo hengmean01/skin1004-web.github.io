@@ -1,0 +1,85 @@
+
+.popup{
+    display: none;
+            position: fixed;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: url(https://i.pinimg.com/736x/73/58/14/73581402f0938bc15e9eec5901faae7d.jpg);
+            padding: 20px;
+            z-index: 1200;
+            border-radius: 8px;
+            width: 600px;
+    
+}
+.overlay {
+    display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(216, 214, 214, 0.5);
+            z-index: 999;
+}
+.close-btn{
+            position: absolute;
+            top: 5px;
+            right: 10px;
+            cursor: pointer;
+            font-size: 22px;
+            color: red;
+}
+
+input{
+    border-radius: 5px;
+    border:1px solid white;
+    padding: 7px;
+    display: block;
+    width: 98%;
+    background: transparent !important;
+}
+.btnLogin{
+    background: rgb(244, 155, 185);
+    border:none;
+    border-radius: 5px;
+    padding: 8px;
+    width: 100%;
+    font-size: 16px;
+    color: white;
+
+}
+.password{
+    display: flex;
+    align-items: baseline;
+}
+.btnLogin:hover{
+    background-color: palevioletred;
+    border: none;
+}
+.createAccount{
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+    color: rgb(241, 94, 140);
+}
+.createAccount p{
+    margin-right: 5px;
+    color: rgb(252, 140, 177);
+}
+.createAccount h4{
+    color: rgb(241, 94, 140);
+}
+.createAccount h4:hover{
+    color: rgb(247, 60, 119);
+    text-decoration: underline;
+}
+h2{
+    padding-top: 20px;
+    text-align: center;
+}
+.bi bi-eye-slash-fill{
+    right: 0;
+    width: 50px;
+}
+
